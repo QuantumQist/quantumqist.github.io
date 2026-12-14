@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Entanglement-assisted telescopy</title>
+  <desc id="desc">Two mirror-symmetric optical telescopes on centered tripod mounts observe a distant star and share an entangled resource.</desc>
+  <defs>
+    <g id="telescope" stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <!-- The tube rotates around the exact apex of the support. -->
+      <path d="M46 115 L28 145 H64 Z" fill="#FFFFFF"/>
+      <path d="M20 145 H72" stroke-width="2"/>
+      <g transform="translate(46 115) rotate(30.411081267125)">
+        <path d="M-7 0 V8 H7 V0" fill="#FFFFFF"/>
+        <rect x="-13" y="-55" width="26" height="55" rx="3" fill="#FFFFFF"/>
+        <path d="M-13 -11 H13"/>
+        <ellipse cx="0" cy="-55" rx="13" ry="4.5" fill="#FFFFFF"/>
+        <ellipse cx="0" cy="-55" rx="8.5" ry="2.6" fill="#000000" stroke="none" opacity=".28"/>
+        <!-- Light ray shares the tube axis x=0; first dash touches the lens center. -->
+        <path d="M0 -55 V-95.677082824757" stroke-dasharray="3 3" opacity=".8"/>
+      </g>
+      <!-- Circular hinge joins the optical tube and its triangular stand. -->
+      <circle cx="46" cy="115" r="4.5" fill="#FFFFFF"/>
+      <circle cx="46" cy="115" r="1.5" fill="#000000" stroke="none"/>
+      <path d="M46 145 V158" opacity=".7"/>
+      <circle cx="46" cy="168" r="10" fill="#FFFFFF"/>
+      <circle cx="46" cy="168" r="4" fill="#000000" stroke="none"/>
+    </g>
+  </defs>
+  <g stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- A circular stellar disk with eight straight radial rays. -->
+    <circle cx="100" cy="23" r="8" fill="#000000" stroke="none"/>
+    <path d="M100 6 V11 M100 35 V40 M83 23 H88 M112 23 H117 M88 11 L91.5 14.5 M108.5 14.5 L112 11"/>
+    <path d="M56 168 H144" stroke-dasharray="3 4"/>
+    <use xlink:href="#telescope"/>
+    <use xlink:href="#telescope" transform="translate(200 0) scale(-1 1)"/>
+  </g>
+  <text x="100" y="191" text-anchor="middle" fill="#000000" font-family="Georgia, serif" font-size="12">Shared entanglement</text>
+</svg>

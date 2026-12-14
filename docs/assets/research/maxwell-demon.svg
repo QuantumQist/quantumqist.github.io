@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Reinforcement learning feedback loop</title>
+  <desc id="desc">An RL agent receives measurement information from a qubit and applies control.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#526D91" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <g fill="none" stroke="#526D91" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+
+    <rect x="65" y="15" width="70" height="43" rx="7" fill="#FAF9F6"/>
+    <g stroke-width="1.2" opacity=".8"><path d="M78 27 L100 36 L122 27 M78 46 L100 36 L122 46 M78 27 L100 36 L78 46"/></g>
+    <g fill="#526D91" stroke="none"><circle cx="78" cy="27" r="3.5"/><circle cx="78" cy="46" r="3.5"/><circle cx="100" cy="36" r="4.5"/><circle cx="122" cy="27" r="3.5"/><circle cx="122" cy="46" r="3.5"/></g>
+    <text x="100" y="74" text-anchor="middle" fill="#526D91" stroke="none" font-family="Georgia, serif" font-size="12">RL agent</text>
+    <path d="M137 36 C184 36 188 105 147 129" marker-end="url(#arrow)"/>
+    <path d="M53 129 C12 105 16 36 63 36" marker-end="url(#arrow)"/>
+    <text x="166" y="82" text-anchor="middle" fill="#526D91" stroke="none" font-family="system-ui, sans-serif" font-size="10">Control</text>
+    <text x="32" y="82" text-anchor="middle" fill="#526D91" stroke="none" font-family="system-ui, sans-serif" font-size="10">Readout</text>
+    <circle cx="100" cy="137" r="40" fill="#FAF9F6"/>
+    <ellipse cx="100" cy="137" rx="40" ry="12" opacity=".6"/>
+    <path d="M100 92 V182 M58 137 H142" stroke-width="1" opacity=".45"/>
+    <path d="M100 137 L122 111" stroke-width="2.4" marker-end="url(#arrow)"/>
+    <circle cx="100" cy="137" r="2.5" fill="#526D91" stroke="none"/>
+    <text x="100" y="195" text-anchor="middle" fill="#526D91" stroke="none" font-family="Georgia, serif" font-size="12">Qubit</text>
+  </g>
+</svg>

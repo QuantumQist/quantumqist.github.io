@@ -1,0 +1,129 @@
+---
+title: "Research"
+toc: false
+---
+
+My research explores the interplay between quantum information, thermodynamics, metrology, and machine learning.
+
+```{=html}
+<article class="research-card" id="maxwell-demon">
+  <div class="research-card-image">
+    <img src="assets/research/maxwells_demon.jpg" alt="" loading="lazy" width="200" height="200">
+  </div>
+  <div class="research-card-content">
+    <h2 class="research-card-title">Artificially Intelligent Maxwell’s Demon</h2>
+    <p class="research-card-description">We demonstrated a conceptual parallel between Maxwell’s demon in thermodynamics and reinforcement learning (RL) agents. In a quantum setting, we trained RL agents to assume the role of Maxwell’s demon and discover optimal feedback-control strategies for cooling quantum systems.</p>
+    <div class="research-card-publications">
+      <div class="research-card-label">Publication</div>
+      <ul class="research-citations">
+
+        <li>
+          <a class="research-citation" href="https://doi.org/10.1088/2058-9565/adbccf" target="_blank" rel="noopener noreferrer">
+            P. A. Erdman, <strong>R. Czupryniak</strong>, B. Bhandari, A. N. Jordan, F. Noé, J. Eisert, and G. Guarnieri, “Artificially intelligent Maxwell’s demon for optimal control of open quantum systems”, <em>Quantum Sci. Technol.</em> <strong>10</strong>, 025047 (2025).<span class="research-external" aria-hidden="true"> ↗</span>
+          </a>
+        </li>
+
+      </ul>
+    </div>
+    <!-- Future notebook link can be inserted here, below the citations. -->
+  </div>
+</article>
+
+<article class="research-card" id="quantum-telescopy">
+  <div class="research-card-image">
+    <img src="assets/research/quantum-telescopy.svg" alt="" loading="lazy" width="200" height="200">
+  </div>
+  <div class="research-card-content">
+    <h2 class="research-card-title">Quantum-enhanced telescopy</h2>
+    <p class="research-card-description">My role in this project was to develop quantum-enhanced long-baseline interferometry protocols, demonstrating how tools from quantum information, quantum metrology, and quantum optics can improve existing telescopy schemes. This project led to two first-author papers.</p>
+    <div class="research-card-publications">
+      <div class="research-card-label">Publications</div>
+      <ul class="research-citations">
+
+        <li>
+          <a class="research-citation" href="https://doi.org/10.1103/PhysRevA.106.032424" target="_blank" rel="noopener noreferrer">
+            <strong>R. Czupryniak</strong>, E. Chitambar, J. Steinmetz, and A. N. Jordan, “Quantum telescopy clock games”, <em>Phys. Rev. A</em> <strong>106</strong>, 032424 (2022).<span class="research-external" aria-hidden="true"> ↗</span>
+          </a>
+        </li>
+
+        <li>
+          <a class="research-citation" href="https://doi.org/10.1103/PhysRevA.108.052408" target="_blank" rel="noopener noreferrer">
+            <strong>R. Czupryniak</strong>, J. Steinmetz, P. G. Kwiat, and A. N. Jordan, “Optimal qubit circuits for quantum-enhanced telescopes”, <em>Phys. Rev. A</em> <strong>108</strong>, 052408 (2023).<span class="research-external" aria-hidden="true"> ↗</span>
+          </a><span class="research-distinction">Editors’ Suggestion</span>
+        </li>
+
+      </ul>
+    </div>
+    <!-- Future notebook link can be inserted here, below the citations. -->
+  </div>
+</article>
+
+<article class="research-card" id="thermal-machines">
+  <div class="research-card-image">
+    <img src="assets/research/thermal-machines.svg" alt="" loading="lazy" width="200" height="200">
+  </div>
+  <div class="research-card-content">
+    <h2 class="research-card-title">Measurement-based quantum thermal machines with feedback control</h2>
+    <p class="research-card-description">In a two-qubit setting, we compared cooling cycles in which measurement, feedback, and thermalization were performed either locally on individual qubits or collectively on the two-qubit system. Although the cycles consisted of the same steps arranged in different orders, we demonstrated that collective schemes can offer a cooling advantage.</p>
+    <div class="research-card-publications">
+      <div class="research-card-label">Publication</div>
+      <ul class="research-citations">
+
+        <li>
+          <a class="research-citation" href="https://doi.org/10.3390/e25020204" target="_blank" rel="noopener noreferrer">
+            B. Bhandari, <strong>R. Czupryniak</strong>, P. A. Erdman, and A. N. Jordan, “Measurement-Based Quantum Thermal Machines with Feedback Control”, <em>Entropy</em> <strong>25</strong>(2), 204 (2023).<span class="research-external" aria-hidden="true"> ↗</span>
+          </a>
+          </a><span class="research-distinction">Cover Paper</span>
+        </li>
+
+      </ul>
+    </div>
+    <!-- Future notebook link can be inserted here, below the citations. -->
+  </div>
+</article>
+
+<article class="research-card" id="radar-autoencoder">
+  <div class="research-card-image">
+    <img src="assets/research/radar-autoencoder.svg" alt="" loading="lazy" width="200" height="200">
+  </div>
+  <div class="research-card-content">
+    <h2 class="research-card-title">Demonstrating superresolution in radar range estimation using a denoising autoencoder</h2>
+    <p class="research-card-description">We showed that autoencoders trained solely to denoise one-dimensional signals can spontaneously learn physically meaningful representations. In the radar range-estimation problem, the learned latent variable encodes the separation between two scatterers and preserves the Fisher-information structure of the signal.</p>
+    <div class="research-card-publications">
+      <div class="research-card-label">Publication</div>
+      <ul class="research-citations">
+
+        <li>
+          <a class="research-citation" href="https://doi.org/10.1103/w6m6-n6rk" target="_blank" rel="noopener noreferrer">
+            <strong>R. Czupryniak</strong>, A. Chakraborty, A. N. Jordan, and J. C. Howell, “Demonstrating superresolution in radar range estimation using a denoising autoencoder”, <em>Phys. Rev. Research</em> <strong>8</strong>, 033157 (2026).<span class="research-external" aria-hidden="true"> ↗</span>
+          </a>
+        </li>
+
+      </ul>
+    </div>
+    <!-- Future notebook link can be inserted here, below the citations. -->
+  </div>
+</article>
+
+<article class="research-card" id="vacuum-engines">
+  <div class="research-card-image">
+    <img src="assets/research/vacuum-engines.svg" alt="" loading="lazy" width="200" height="200">
+  </div>
+  <div class="research-card-content">
+    <h2 class="research-card-title">Universal characterization of quantum vacuum measurement engines</h2>
+    <p class="research-card-description">We developed a general description of a class of measurement-powered thermodynamic machines whose average performance is governed by the ground-state energy landscape. The mean energy supplied by measurement depends on the slope of this landscape, while the mean work extracted per cycle depends on both its slope and the change in ground-state energy.</p>
+    <div class="research-card-publications">
+      <div class="research-card-label">Preprint</div>
+      <ul class="research-citations">
+
+        <li>
+          <a class="research-citation" href="https://arxiv.org/abs/2602.03706" target="_blank" rel="noopener noreferrer">
+            <strong>R. Czupryniak</strong>, B. Bhandari, P. A. Erdman, and A. N. Jordan, “Universal Characterization of Quantum Vacuum Measurement Engines”, <em>arXiv:2602.03706</em> (2026).<span class="research-external" aria-hidden="true"> ↗</span>
+        </li>
+
+      </ul>
+    </div>
+    <!-- Future notebook link can be inserted here, below the citations. -->
+  </div>
+</article>
+```

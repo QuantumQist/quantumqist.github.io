@@ -1,0 +1,41 @@
+
+/*-- scss:defaults --*/
+
+// ========================================
+// CELESTIAL LIGHT THEME
+// ========================================
+
+// Background and text
+$body-bg: #FAF9F6;
+$body-color: #293244;
+$headings-color: #293244;
+
+// Navigation bar
+$navbar-bg: #202B40;
+$navbar-fg: #F7F3EA;
+$navbar-hl: #F7F3EA;
+
+// Links and accent colors
+$primary: #526D91;
+$secondary: #657183;
+$link-color: #526D91;
+$link-hover-color: #344C6B;
+
+// Borders
+$border-color: #D7DCE2;
+
+// Code blocks
+$code-block-bg: #F0EEE9;
+$code-color: #526D91;
+
+// Body typography
+$font-family-sans-serif: system-ui, -apple-system,
+  BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+$font-size-base: 1.05rem;
+$line-height-base: 1.7;
+
+// Heading typography
+$headings-font-family: Georgia, "Times New Roman", serif;
+$headings-font-weight: 400;
+$headings-line-height: 1.25;

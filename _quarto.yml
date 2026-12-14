@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - assets/**
+    - simulations/**
+
+website:
+  title: "QuantumQist"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: CV
+      - href: research.qmd
+        text: Research
+      - href: education.qmd
+        text: Educational materials
+      - href: contact.qmd
+        text: Contact
+
+
+format:
+  html:
+    theme:
+      - cosmo
+      - theme.scss
+    css: styles.css
+    toc: true

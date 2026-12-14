@@ -1,0 +1,28 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160">
+
+    <g stroke="#526D91" stroke-width="1" fill="none">
+
+        <!-- Central circles -->
+        <circle cx="100" cy="80" r="42"></circle>
+        <circle cx="100" cy="80" r="29" stroke-dasharray="1 4"></circle>
+
+        <!-- Orbital curves -->
+        <ellipse cx="100" cy="80" rx="72" ry="20" transform="rotate(-35 100 80)"></ellipse>
+
+        <ellipse cx="100" cy="80" rx="72" ry="20" transform="rotate(35 100 80)"></ellipse>
+
+        <!-- Celestial bodies -->
+        <circle cx="100" cy="80" r="6" fill="#526D91"></circle>
+        <circle cx="142" cy="80" r="3.5" fill="#526D91"></circle>
+        <circle cx="54" cy="110" r="3" fill="#526D91"></circle>
+
+        <!-- Stars -->
+        <path d="M32 27V41 M25 34H39"></path>
+        <path d="M166 119V133 M159 126H173"></path>
+
+        <circle cx="157" cy="29" r="1.5" fill="#526D91"></circle>
+        <circle cx="31" cy="113" r="1.5" fill="#526D91"></circle>
+
+    </g>
+</svg>

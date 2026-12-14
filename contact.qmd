@@ -1,0 +1,56 @@
+
+
+
+::: {.contact-layout}
+
+Feel free to reach out to me or follow my educational content on social media.
+
+```{=html}
+<a class="contact-card" href="mailto:r_czupryn@icloud.com">
+    <div class="contact-icon">
+        <i class="bi bi-envelope"></i>
+    </div>
+    <div class="contact-content">
+        <div class="contact-title">Email</div>
+        <div class="contact-handle">r_czupryn@icloud.com</div>
+        <div class="contact-description">
+            Scientific inquiries and correspondence
+        </div>
+    </div>
+    <i class="bi bi-arrow-up-right contact-arrow"></i>
+</a>
+
+<a class="contact-card"
+   href="https://www.youtube.com/@kawa_w_teorii"
+   target="_blank" rel="noopener noreferrer">
+    <div class="contact-icon">
+        <i class="bi bi-youtube"></i>
+    </div>
+    <div class="contact-content">
+        <div class="contact-title">YouTube</div>
+        <div class="contact-handle">@kawa_w_teorii</div>
+        <div class="contact-description">
+            Physics lectures and educational videos, Polish language
+        </div>
+    </div>
+    <i class="bi bi-arrow-up-right contact-arrow"></i>
+</a>
+
+<a class="contact-card"
+   href="https://www.tiktok.com/@quantum_qist"
+   target="_blank" rel="noopener noreferrer">
+    <div class="contact-icon">
+        <i class="bi bi-tiktok"></i>
+    </div>
+    <div class="contact-content">
+        <div class="contact-title">TikTok</div>
+        <div class="contact-handle">@quantum_qist</div>
+        <div class="contact-description">
+            Short-form billiards content
+        </div>
+    </div>
+    <i class="bi bi-arrow-up-right contact-arrow"></i>
+</a>
+```
+
+:::

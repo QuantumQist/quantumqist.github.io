@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research explores the interplay between quantum information, thermodynamics, metrology, and machine learning.\n\n  \n    \n  \n  \n    Artificially Intelligent Maxwell’s Demon\n    We demonstrated a conceptual parallel between Maxwell’s demon in thermodynamics and reinforcement learning (RL) agents. In a quantum setting, we trained RL agents to assume the role of Maxwell’s demon and discover optimal feedback-control strategies for cooling quantum systems.\n    \n      Publication\n      \n\n        \n          \n            P. A. Erdman, R. Czupryniak, B. Bhandari, A. N. Jordan, F. Noé, J. Eisert, and G. Guarnieri, “Artificially intelligent Maxwell’s demon for optimal control of open quantum systems”, Quantum Sci. Technol. 10, 025047 (2025). ↗\n          \n        \n\n      \n    \n    \n  \n\n\n\n  \n    \n  \n  \n    Quantum-enhanced telescopy\n    My role in this project was to develop quantum-enhanced long-baseline interferometry protocols, demonstrating how tools from quantum information, quantum metrology, and quantum optics can improve existing telescopy schemes. This project led to two first-author papers.\n    \n      Publications\n      \n\n        \n          \n            R. Czupryniak, E. Chitambar, J. Steinmetz, and A. N. Jordan, “Quantum telescopy clock games”, Phys. Rev. A 106, 032424 (2022). ↗\n          \n        \n\n        \n          \n            R. Czupryniak, J. Steinmetz, P. G. Kwiat, and A. N. Jordan, “Optimal qubit circuits for quantum-enhanced telescopes”, Phys. Rev. A 108, 052408 (2023). ↗\n          Editors’ Suggestion\n        \n\n      \n    \n    \n  \n\n\n\n  \n    \n  \n  \n    Measurement-based quantum thermal machines with feedback control\n    In a two-qubit setting, we compared cooling cycles in which measurement, feedback, and thermalization were performed either locally on individual qubits or collectively on the two-qubit system. Although the cycles consisted of the same steps arranged in different orders, we demonstrated that collective schemes can offer a cooling advantage.\n    \n      Publication\n      \n\n        \n          \n            B. Bhandari, R. Czupryniak, P. A. Erdman, and A. N. Jordan, “Measurement-Based Quantum Thermal Machines with Feedback Control”, Entropy 25(2), 204 (2023). ↗\n          \n          Cover Paper\n        \n\n      \n    \n    \n  \n\n\n\n  \n    \n  \n  \n    Demonstrating superresolution in radar range estimation using a denoising autoencoder\n    We showed that autoencoders trained solely to denoise one-dimensional signals can spontaneously learn physically meaningful representations. In the radar range-estimation problem, the learned latent variable encodes the separation between two scatterers and preserves the Fisher-information structure of the signal.\n    \n      Publication\n      \n\n        \n          \n            R. Czupryniak, A. Chakraborty, A. N. Jordan, and J. C. Howell, “Demonstrating superresolution in radar range estimation using a denoising autoencoder”, Phys. Rev. Research 8, 033157 (2026). ↗\n          \n        \n\n      \n    \n    \n  \n\n\n\n  \n    \n  \n  \n    Universal characterization of quantum vacuum measurement engines\n    We developed a general description of a class of measurement-powered thermodynamic machines whose average performance is governed by the ground-state energy landscape. The mean energy supplied by measurement depends on the slope of this landscape, while the mean work extracted per cycle depends on both its slope and the change in ground-state energy.\n    \n      Preprint\n      \n\n        \n          \n            R. Czupryniak, B. Bhandari, P. A. Erdman, and A. N. Jordan, “Universal Characterization of Quantum Vacuum Measurement Engines”, arXiv:2602.03706 (2026). ↗"
+  },
+  {
+    "objectID": "posts.html",
+    "href": "posts.html",
+    "title": "Posts",
+    "section": "",
+    "text": "Scientific posts and discussions."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "QuantumQist",
+    "section": "",
+    "text": "Feel free to reach out to me or follow my educational content on social media.\n\n    \n        \n    \n    \n        Email\n        r_czupryn@icloud.com\n        \n            Scientific inquiries and correspondence\n        \n    \n    \n\n\n\n    \n        \n    \n    \n        YouTube\n        @kawa_w_teorii\n        \n            Physics lectures and educational videos, Polish language\n        \n    \n    \n\n\n\n    \n        \n    \n    \n        TikTok\n        @quantum_qist\n        \n            Short-form billiards content"
+  },
+  {
+    "objectID": "education.html",
+    "href": "education.html",
+    "title": "Educational materials",
+    "section": "",
+    "text": "Statistical mechanics\n        \n\n        \n            The one-dimensional Ising model\n        \n\n        \n            An interactive exploration of the transfer matrix method. We derive the partition function and investigate magnetization and spin correlations.\n        \n\n        \n            Explore the notebook ↗"
+  },
+  {
+    "objectID": "education.html#lecture-notes",
+    "href": "education.html#lecture-notes",
+    "title": "Educational materials",
+    "section": "",
+    "text": "Coming soon."
+  },
+  {
+    "objectID": "education.html#interactive-notebooks",
+    "href": "education.html#interactive-notebooks",
+    "title": "Educational materials",
+    "section": "Interactive notebooks",
+    "text": "Interactive notebooks\nComing soon."
+  },
+  {
+    "objectID": "education.html#educational-videos",
+    "href": "education.html#educational-videos",
+    "title": "Educational materials",
+    "section": "Educational videos",
+    "text": "Educational videos\nComing soon."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About me",
+    "section": "",
+    "text": "I am a physicist with a broad interest in quantum mechanics, particularly in the foundations and applications of quantum measurement theory. I am fascinated by the interplay between fundamental questions in physics and the development of novel quantum technologies."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "QuantumQist",
+    "section": "",
+    "text": "Robert Czupryniak\n\nPhysicist | Quantum Measurement Theory\n\n  r_czupryn@icloud.com    ORCID \n  Google Scholar \n\n\n\n\n\nAbout me\n\n\nI am a physicist interested in quantum mechanics, with a particular focus on quantum measurement theory. My PhD research focused on its applications in distributed quantum sensing and quantum thermodynamic machines.\nIf I were given the freedom to pursue research without funding constraints, I would devote my efforts to exploring the foundations of quantum measurement, particularly the measurement postulate and the question of what actually happens during a quantum measurement. My dream job would be one that gives me the freedom to explore these fundamental questions.\nThis website brings together my scientific research and educational materials, reflecting both my research interests and my enthusiasm for explaining physics."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "QuantumQist",
+    "section": "Research interests",
+    "text": "Research interests\n\nQuantum measurement theory · Quantum metrology · Quantum information\nQuantum thermodynamics · Machine learning in physics"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "QuantumQist",
+    "section": "Education",
+    "text": "Education\n\nPhD, Physics\nUniversity of Rochester\nRochester, NY, USA\nBSc & MSc, Technical Physics\nWrocław University of Science and Technology\nWrocław, Poand"
+  },
+  {
+    "objectID": "index.html#research-highlights",
+    "href": "index.html#research-highlights",
+    "title": "QuantumQist",
+    "section": "Research highlights",
+    "text": "Research highlights\nComing soon."
+  },
+  {
+    "objectID": "education/ising-model.html",
+    "href": "education/ising-model.html",
+    "title": "The one-dimensional Ising model",
+    "section": "",
+    "text": "← Educational materials\n    \n\n    \n        Open standalone ↗"
+  },
+  {
+    "objectID": "about.html#scientific-interests",
+    "href": "about.html#scientific-interests",
+    "title": "About me",
+    "section": "Scientific interests",
+    "text": "Scientific interests\n\n\nQuantum measurement theory\nI find quantum measurement theory both mysterious and powerful. It is mysterious because the physical meaning of the measurement postulate remains elusive, and powerful because the predictions of quantum mechanics allow for highly nontrivial measurement scenarios with no obvious counterparts in classical physics.\nQuantum information\nWhile my research does not focus directly on the foundations of quantum information theory, many concepts and ideas developed within this field find their applications in quantum measurement protocols.\nQuantum thermodynamics\nPart of my previous research focused on exploiting the energetic effects of quantum measurement as a resource in quantum thermodynamic cycles. I am particularly interested in the interplay between quantum measurement and thermodynamics.\nMachine learning in physics\nI find machine learning methods particularly powerful for discovering and studying the optimal behavior of quantum devices. Moreover, I am fascinated by the parallels between certain physical models and machine learning algorithms, such as the connection between the operation of Maxwell’s demon and the principles of reinforcement learning."
+  }
+]

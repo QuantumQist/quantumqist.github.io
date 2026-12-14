@@ -1,0 +1,35 @@
+
+---
+title: "Educational materials"
+toc: false
+---
+
+```{=html}
+<a class="education-card" href="education/ising-model.html">
+
+    <div class="education-card-image">
+        <img src="assets/education/ising-model.svg" alt="">
+    </div>
+
+    <div class="education-card-content">
+
+        <div class="education-card-category">
+            Statistical mechanics
+        </div>
+
+        <h2 class="education-card-title">
+            The one-dimensional Ising model
+        </h2>
+
+        <p class="education-card-description">
+            An interactive exploration of the transfer matrix method. We derive the partition function and investigate magnetization and spin correlations.
+        </p>
+
+        <div class="education-card-link">
+            Explore the notebook ↗
+        </div>
+
+    </div>
+
+</a>
+```

@@ -1,0 +1,30 @@
+
+---
+title: "About me"
+page-layout: article
+toc: false
+---
+
+I am a physicist with a broad interest in quantum mechanics, particularly in the foundations and applications of quantum measurement theory. I am fascinated by the interplay between fundamental questions in physics and the development of novel quantum technologies.
+
+## Scientific interests
+
+::: {.scientific-interests}
+
+- **Quantum measurement theory**
+
+  I find quantum measurement theory both mysterious and powerful. It is mysterious because the physical meaning of the measurement postulate remains elusive, and powerful because the predictions of quantum mechanics allow for highly nontrivial measurement scenarios with no obvious counterparts in classical physics.
+
+- **Quantum information**
+
+  While my research does not focus directly on the foundations of quantum information theory, many concepts and ideas developed within this field find their applications in quantum measurement protocols.
+
+- **Quantum thermodynamics**
+
+  Part of my previous research focused on exploiting the energetic effects of quantum measurement as a resource in quantum thermodynamic cycles. I am particularly interested in the interplay between quantum measurement and thermodynamics.
+
+- **Machine learning in physics**
+
+  I find machine learning methods particularly powerful for discovering and studying the optimal behavior of quantum devices. Moreover, I am fascinated by the parallels between certain physical models and machine learning algorithms, such as the connection between the operation of Maxwell's demon and the principles of reinforcement learning.
+
+:::

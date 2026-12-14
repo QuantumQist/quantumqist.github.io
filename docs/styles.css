@@ -1,0 +1,796 @@
+/* ============================================================
+   QuantumQist — Celestial Light
+   Site-wide styles, homepage, page components and responsive rules
+   ============================================================ */
+
+/* 1. Design tokens */
+
+:root {
+    --celestial-bg: #FAF9F6;
+    --celestial-navy: #202B40;
+    --celestial-accent: #526D91;
+    --celestial-accent-hover: #344C6B;
+    --celestial-text: #293244;
+    --celestial-muted: #657183;
+    --celestial-border: #D7DCE2;
+    --celestial-image-border: #E2E5EA;
+    --celestial-white: #FFFFFF;
+    --celestial-icon-bg: #F0F3F7;
+    --celestial-hover-bg: #F5F5F3;
+    --celestial-opacity: 0.65;
+    --celestial-serif: Georgia, "Times New Roman", serif;
+    --celestial-section-size: 0.9rem;
+    --celestial-section-weight: 600;
+    --celestial-section-tracking: 0.06em;
+    --celestial-section-leading: 1.4;
+    --celestial-card-radius: 20px;
+    --celestial-image-radius: 14px;
+    --celestial-shadow: 0 4px 16px rgba(32, 43, 64, 0.06);
+    --profile-line-gap: 8px;
+    --profile-icon-size: 22px;
+}
+
+/* 2. Navigation, headings and links */
+
+#quarto-header .navbar {
+    border-bottom: 1px solid var(--celestial-accent);
+}
+
+.navbar-brand {
+    font-family: var(--celestial-serif);
+    font-weight: 400;
+    font-size: 1.5rem;
+    letter-spacing: 0.5px;
+}
+
+.navbar-nav .nav-link {
+    font-size: 0.95rem;
+}
+
+.navbar-nav .nav-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+h1 {
+    letter-spacing: -0.5px;
+}
+
+h2 {
+    border-bottom: 1px solid var(--celestial-border);
+    padding-bottom: 0.4rem;
+}
+
+main a {
+    text-decoration: underline;
+    text-decoration-color: var(--celestial-border);
+    text-underline-offset: 3px;
+}
+
+main a:hover {
+    text-decoration-color: var(--celestial-accent);
+}
+
+::selection {
+    background: #D7E0EC;
+    color: var(--celestial-text);
+}
+
+/* 2a. Native Quarto page typography
+   Apply the homepage's editorial style to other page content.
+   Navigation, the homepage profile and embedded notebooks keep their own styles.
+   Component headings are excluded so cards, listings and callouts retain their hierarchy. */
+
+body:not(:has(.home-layout)) main#quarto-document-content {
+    font-family: var(--celestial-serif);
+    color: var(--celestial-text);
+    line-height: 1.7;
+}
+
+/* Page titles and primary section headings share the homepage's label style. */
+body:not(:has(.home-layout)) #title-block-header .title,
+main#quarto-document-content:not(:has(.home-layout))
+    :is(h1, h2):not(:where(.research-card *, .education-card *, .contact-card *,
+                          .quarto-listing *, .callout *, .panel-tabset *)) {
+    font-family: var(--celestial-serif);
+    font-size: var(--celestial-section-size);
+    font-weight: var(--celestial-section-weight);
+    line-height: var(--celestial-section-leading);
+    letter-spacing: var(--celestial-section-tracking);
+    text-transform: uppercase;
+    color: var(--celestial-accent);
+    border: none;
+    padding: 0;
+    margin: 0 0 1rem;
+}
+
+/* Thin separators above major sections, as on the homepage. */
+main#quarto-document-content:not(:has(.home-layout))
+    h2:not(:where(.research-card *, .education-card *, .contact-card *,
+                  .quarto-listing *, .callout *, .panel-tabset *)) {
+    margin: 1.5rem 0 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--celestial-border);
+}
+
+/* Secondary headings retain a larger, sentence-case serif style. */
+main#quarto-document-content:not(:has(.home-layout))
+    :is(h3, h4):not(:where(.research-card *, .education-card *, .contact-card *,
+                          .quarto-listing *, .callout *, .panel-tabset *)) {
+    font-family: var(--celestial-serif);
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: normal;
+    text-transform: none;
+    color: var(--celestial-text);
+    margin: 1.25rem 0 0.8rem;
+}
+
+main#quarto-document-content:not(:has(.home-layout))
+    h3:not(:where(.research-card *, .education-card *, .contact-card *,
+                  .quarto-listing *, .callout *, .panel-tabset *)) {
+    font-size: 1.4rem;
+}
+
+main#quarto-document-content:not(:has(.home-layout))
+    h4:not(:where(.research-card *, .education-card *, .contact-card *,
+                  .quarto-listing *, .callout *, .panel-tabset *)) {
+    font-size: 1.15rem;
+}
+
+/* Keep code and notebook controls distinct from the prose typography. */
+main#quarto-document-content:not(:has(.home-layout)) :is(pre, code, kbd, samp) {
+    font-family: var(--bs-font-monospace, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+}
+
+
+/* 3. Homepage — layout and profile */
+
+body:has(.home-layout) #title-block-header {
+    display: none;
+}
+
+.home-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    align-items: start;
+    gap: 4rem;
+    max-width: 1100px;
+    margin: 0 auto 4rem;
+}
+
+.home-profile {
+    min-width: 0;
+    text-align: center;
+}
+
+.profile-name {
+    font-family: var(--celestial-serif);
+    font-size: 1.8rem;
+    line-height: 1.3;
+}
+
+.profile-position {
+    color: var(--celestial-accent);
+    font-size: 1.1rem;
+}
+
+/* Circular photograph and astronomical rings */
+.home-avatar {
+    --avatar-size: 200px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--avatar-size);
+    height: var(--avatar-size);
+    margin: 1rem auto 2rem;
+    border-radius: 50%;
+    background: #E5E9EF;
+    font-family: var(--celestial-serif);
+    font-size: 3.5rem;
+    color: var(--celestial-accent);
+}
+
+.home-avatar p,
+.home-avatar figure,
+.home-avatar .quarto-figure {
+    margin: 0;
+}
+
+.home-avatar::before,
+.home-avatar::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    opacity: var(--celestial-opacity);
+    pointer-events: none;
+}
+
+.home-avatar::before {
+    inset: -13px;
+    border: 1px solid var(--celestial-accent);
+}
+
+.home-avatar::after {
+    inset: -7px;
+    border: 1px dotted var(--celestial-accent);
+}
+
+.home-photo {
+    display: block;
+    width: var(--avatar-size, 200px);
+    height: var(--avatar-size, 200px);
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Academic links — equal spacing after the specialization line.
+   The name and its existing paragraph spacing are left unchanged. */
+.home-profile > p:has(+ .profile-links) {
+    margin-bottom: 0;
+}
+
+.profile-links {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--profile-line-gap);
+    width: fit-content;
+    max-width: 100%;
+    margin: var(--profile-line-gap) auto 0;
+    padding: 0;
+    border: none;
+}
+
+.home-profile .profile-links a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    font: inherit;
+    color: var(--celestial-text);
+    text-align: left;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.profile-links .academic-icon,
+.profile-links i {
+    display: block;
+    flex-shrink: 0;
+    width: var(--profile-icon-size);
+    height: var(--profile-icon-size);
+    margin: 0;
+    padding: 0;
+    font-size: var(--profile-icon-size);
+    line-height: var(--profile-icon-size);
+    object-fit: contain;
+    text-align: center;
+}
+
+/* Normalize wrappers that Quarto may generate around links. */
+.profile-links p {
+    display: contents;
+}
+
+.profile-links figure,
+.profile-links .quarto-figure {
+    margin: 0;
+    padding: 0;
+}
+
+.profile-links br {
+    display: none;
+}
+
+.home-profile .profile-links a:hover {
+    color: var(--celestial-accent);
+    text-decoration: underline;
+}
+
+/* 4. Homepage — biography and research interests */
+
+.home-biography {
+    min-width: 0;
+    font-family: var(--celestial-serif);
+}
+
+.home-intro {
+    display: block;
+    margin: 0;
+}
+
+.home-biography .home-intro h1,
+.home-biography .home-research-interests h2 {
+    margin: 0 0 1rem;
+    padding: 0;
+    border: none;
+    font-family: var(--celestial-serif);
+    font-size: var(--celestial-section-size);
+    font-weight: var(--celestial-section-weight);
+    line-height: var(--celestial-section-leading);
+    letter-spacing: var(--celestial-section-tracking);
+    text-transform: uppercase;
+    color: var(--celestial-accent);
+}
+
+.home-research-interests {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--celestial-border);
+}
+
+.home-research-interests h3 {
+    margin: 0 0 0.8rem;
+    font-family: var(--celestial-serif);
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1.3;
+    color: var(--celestial-text);
+}
+
+.home-research-interests .research-keywords {
+    font-size: 0.95rem;
+    line-height: 1.9;
+    color: var(--celestial-text);
+}
+
+.research-keywords p {
+    margin: 0;
+}
+
+/* Optional homepage sections retained for future use. */
+.home-tagline {
+    font-family: var(--celestial-serif);
+    font-style: italic;
+    color: var(--celestial-accent);
+    font-size: 1.15rem;
+}
+
+.home-details {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--celestial-border);
+}
+
+.home-details::before {
+    content: "";
+    position: absolute;
+    top: -4px;
+    left: calc(50% - 4px);
+    width: 8px;
+    height: 8px;
+    background: var(--celestial-accent);
+    transform: rotate(45deg);
+}
+
+.home-details h2 {
+    font-size: 1.4rem;
+    border-bottom: none;
+}
+
+.home-interests ul {
+    padding-left: 1.2rem;
+}
+
+.home-section {
+    max-width: 1100px;
+    margin: 4rem auto;
+    padding-top: 2rem;
+    border-top: 1px solid var(--celestial-border);
+}
+
+.home-section h2 {
+    text-align: center;
+    border-bottom: none;
+}
+
+/* 5. About me page — scientific interests */
+
+.scientific-interests ul {
+    list-style: none;
+    padding-left: 1.5rem;
+}
+
+.scientific-interests li {
+    position: relative;
+    padding-left: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.scientific-interests li::before {
+    content: "";
+    position: absolute;
+    left: -1rem;
+    top: 0.65em;
+    width: 7px;
+    height: 7px;
+    background: var(--celestial-accent);
+    transform: rotate(45deg);
+}
+
+.scientific-interests li strong {
+    font-family: var(--celestial-serif);
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--celestial-text);
+}
+
+.scientific-interests li p {
+    margin-bottom: 0.4rem;
+}
+
+/* 6. Shared research and educational cards */
+
+.education-card,
+.research-card {
+    display: grid;
+    grid-template-columns: 170px minmax(0, 1fr);
+    gap: 1.5rem;
+    padding: 1.25rem;
+    margin: 1.5rem 0;
+    background: var(--celestial-bg);
+    border: 1px solid var(--celestial-border);
+    border-radius: var(--celestial-card-radius);
+    color: var(--celestial-text);
+}
+
+.education-card-image,
+.research-card-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    aspect-ratio: 1 / 1;
+    padding: 0.25rem;
+    background: var(--celestial-white);
+    border: 1px solid var(--celestial-image-border);
+    border-radius: var(--celestial-image-radius);
+    overflow: hidden;
+}
+
+.education-card-image img,
+.research-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.education-card-content,
+.research-card-content {
+    min-width: 0;
+}
+
+.education-card .education-card-title,
+.research-card .research-card-title {
+    margin: 0 0 0.6rem;
+    padding: 0;
+    border: none;
+    font-family: var(--celestial-serif);
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1.3;
+    color: var(--celestial-text);
+}
+
+.education-card-description,
+.research-card-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.education-card-category,
+.research-card-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    font-family: var(--celestial-serif);
+    letter-spacing: var(--celestial-section-tracking);
+    text-transform: uppercase;
+    color: var(--celestial-accent);
+}
+
+/* 7. Educational materials */
+
+.education-card {
+    align-items: center;
+    text-decoration: none !important;
+    transition: border-color 0.2s ease,
+                background-color 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.education-card:hover {
+    border-color: var(--celestial-accent);
+    background: var(--celestial-hover-bg);
+    color: var(--celestial-text);
+    transform: translateY(-2px);
+    box-shadow: var(--celestial-shadow);
+}
+
+.education-card-category {
+    margin-bottom: 0.5rem;
+}
+
+.education-card-description {
+    margin-bottom: 0.75rem;
+}
+
+.education-card-meta {
+    margin-bottom: 0.75rem;
+    font-size: 0.75rem;
+    color: var(--celestial-muted);
+}
+
+.education-card-link {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--celestial-accent);
+}
+
+.education-card:hover .education-card-link {
+    text-decoration: underline;
+}
+
+/* 8. Research projects and publications */
+
+.research-card {
+    align-items: start;
+}
+
+.research-card .research-card-title {
+    margin-bottom: 0.65rem;
+}
+
+.research-card-description {
+    margin: 0 0 0.9rem;
+}
+
+.research-card-publications {
+    padding-top: 0.7rem;
+    border-top: 1px solid var(--celestial-border);
+}
+
+.research-card-label {
+    margin-bottom: 0.4rem;
+}
+
+.research-citations {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.research-citations li {
+    margin: 0 0 0.65rem;
+    font-size: 0.85rem;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+.research-citations li:last-child {
+    margin-bottom: 0;
+}
+
+main .research-card a.research-citation {
+    color: var(--celestial-accent);
+    text-decoration: none;
+}
+
+main .research-card a.research-citation:hover {
+    color: var(--celestial-accent-hover);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.research-external {
+    white-space: nowrap;
+}
+
+.research-distinction {
+    display: block;
+    margin-top: 0.15rem;
+    font-size: 0.76rem;
+    font-style: italic;
+    color: var(--celestial-muted);
+}
+
+.research-notebook-link {
+    display: inline-block;
+    margin-top: 0.8rem;
+    font-size: 0.9rem;
+    color: var(--celestial-accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* 9. Integrated notebook reader */
+
+.notebook-navigation {
+    font-family: var(--bs-body-font-family, system-ui, sans-serif);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0.75rem 0;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--celestial-border);
+    font-size: 0.85rem;
+}
+
+.notebook-navigation a {
+    color: var(--celestial-accent);
+    text-decoration: none;
+}
+
+.notebook-navigation a:hover {
+    text-decoration: underline;
+}
+
+.notebook-frame {
+    display: block;
+    width: 100%;
+    height: 85vh;
+    min-height: 400px;
+    border: none;
+    background: var(--celestial-bg);
+}
+
+/* 10. Contact page */
+
+.contact-layout {
+    max-width: 800px;
+    margin: 1rem auto 3rem;
+}
+
+main a.contact-card {
+    display: grid;
+    grid-template-columns: 75px minmax(0, 1fr) 20px;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.25rem;
+    margin: 1.25rem 0;
+    background: var(--celestial-white);
+    border: 1px solid var(--celestial-border);
+    border-radius: var(--celestial-card-radius);
+    color: var(--celestial-text);
+    text-decoration: none;
+    transition: border-color 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+main a.contact-card:hover {
+    border-color: var(--celestial-accent);
+    transform: translateY(-2px);
+    box-shadow: var(--celestial-shadow);
+}
+
+.contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    background: var(--celestial-icon-bg);
+    border-radius: var(--celestial-image-radius);
+    font-size: 2rem;
+    color: var(--celestial-accent);
+}
+
+.contact-title {
+    margin-bottom: 0.25rem;
+    font-family: var(--celestial-serif);
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.contact-handle {
+    font-size: 0.95rem;
+    color: var(--celestial-accent);
+    overflow-wrap: anywhere;
+}
+
+.contact-description {
+    margin-top: 0.25rem;
+    font-size: 0.85rem;
+    color: var(--celestial-muted);
+}
+
+.contact-arrow {
+    font-size: 1rem;
+    color: var(--celestial-accent);
+}
+
+/* 11. Keyboard accessibility */
+
+.education-card:focus-visible,
+.research-card a:focus-visible,
+.contact-card:focus-visible,
+.profile-links a:focus-visible {
+    outline: 2px solid var(--celestial-accent);
+    outline-offset: 3px;
+}
+
+/* 12. Responsive layout */
+
+@media (max-width: 768px) {
+    .home-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2.5rem;
+        margin: 0 auto 2rem;
+    }
+
+    .home-details {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .home-avatar {
+        --avatar-size: 170px;
+    }
+}
+
+@media (max-width: 600px) {
+    .education-card,
+    .research-card {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .research-card {
+        padding: 1rem;
+    }
+
+    .education-card-image,
+    .research-card-image {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .education-card-image {
+        max-width: 180px;
+    }
+
+    .research-card-image {
+        max-width: 170px;
+    }
+
+    main a.contact-card {
+        grid-template-columns: 50px minmax(0, 1fr) 15px;
+        gap: 0.8rem;
+        padding: 1rem;
+    }
+
+    .contact-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+        border-radius: 10px;
+    }
+
+    .contact-title {
+        font-size: 1.2rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .education-card,
+    main a.contact-card {
+        transition: none;
+    }
+
+    .education-card:hover,
+    main a.contact-card:hover {
+        transform: none;
+    }
+}

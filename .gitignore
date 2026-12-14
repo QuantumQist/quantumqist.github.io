@@ -1,0 +1,20 @@
+# Python environment
+.venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Quarto temporary files
+.quarto/
+
+# Marimo temporary files
+__marimo__/
+
+# macOS
+.DS_Store
+
+# Environment variables and secrets
+.env
+/.quarto/
+**/*.quarto_ipynb

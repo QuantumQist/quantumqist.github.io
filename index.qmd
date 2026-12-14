@@ -1,0 +1,74 @@
+---
+title: "QuantumQist"
+title-block-style: none
+page-layout: full
+toc: false
+---
+
+:::::: {.home-layout}
+
+::::: {.home-profile}
+
+::: {.home-avatar}
+![](assets/intro_website/profile_pic.png){.home-photo fig-alt="Robert Czupryniak"}
+:::
+
+::: {.profile-name}
+Robert Czupryniak
+:::
+
+Physicist | Quantum Measurement Theory
+
+```{=html}
+<div class="profile-links">
+  <a href="mailto:r_czupryn@icloud.com">
+    <i class="bi bi-envelope" aria-hidden="true"></i> r_czupryn@icloud.com
+  </a>
+  <a href="https://orcid.org/0000-0003-3679-1169" target="_blank" rel="noopener noreferrer">
+    <img class="academic-icon" src="https://cdn.simpleicons.org/orcid/A6CE39" alt="">
+    ORCID
+  </a>
+  <a href="https://scholar.google.com/citations?user=LzRs0AoAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer">
+    <img class="academic-icon" src="https://cdn.simpleicons.org/googlescholar/4285F4" alt="">
+    Google Scholar
+  </a>
+</div>
+```
+
+:::::
+
+::::: {.home-biography}
+
+:::: {.home-intro}
+
+::: {.home-intro-text}
+
+# About me
+
+:::
+
+::::
+
+I am a physicist interested in quantum mechanics, with a particular focus on quantum measurement theory. My PhD research focused on its applications in distributed quantum sensing and quantum thermodynamic machines.
+
+If I were given the freedom to pursue research without funding constraints, I would devote my efforts to exploring the foundations of quantum measurement, particularly the measurement postulate and the question of what actually happens during a quantum measurement. My dream job would be one that gives me the freedom to explore these fundamental questions.
+
+This website brings together my scientific research and educational materials, reflecting both my research interests and my enthusiasm for explaining physics.
+
+:::: {.home-research-interests}
+
+## Research interests
+
+::: {.research-keywords}
+
+Quantum measurement theory · Quantum metrology · Quantum information 
+
+Quantum thermodynamics · Machine learning in physics
+
+:::
+
+::::
+
+:::::
+
+::::::
