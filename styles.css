@@ -439,6 +439,7 @@ body:has(.home-layout) #title-block-header {
     border: 1px solid var(--celestial-border);
     border-radius: var(--celestial-card-radius);
     color: var(--celestial-text);
+    background-color: #E9EDF1;
 }
 
 .education-card-image,

@@ -5,7 +5,16 @@ page-layout: article
 toc: false
 ---
 
-I am a physicist with a broad interest in quantum mechanics, particularly in the foundations and applications of quantum measurement theory. I am fascinated by the interplay between fundamental questions in physics and the development of novel quantum technologies.
+I am a physicist with a broad interest in quantum mechanics, particularly in the foundations and applications of quantum measurement theory. 
+
+```{=html}
+<a class="cv-download" href="assets/cv/CV.pdf"
+   target="_blank" rel="noopener noreferrer">
+    <i class="bi bi-file-earmark-pdf"></i>
+    <span>Download CV (PDF)</span>
+    <i class="bi bi-arrow-up-right"></i>
+</a>
+```
 
 ## Scientific interests
 
@@ -26,5 +35,3 @@ I am a physicist with a broad interest in quantum mechanics, particularly in the
 - **Machine learning in physics**
 
   I find machine learning methods particularly powerful for discovering and studying the optimal behavior of quantum devices. Moreover, I am fascinated by the parallels between certain physical models and machine learning algorithms, such as the connection between the operation of Maxwell's demon and the principles of reinforcement learning.
-
-:::
