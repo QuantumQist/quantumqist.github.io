@@ -25,7 +25,7 @@
     "href": "education.html",
     "title": "Educational materials",
     "section": "",
-    "text": "Statistical mechanics\n        \n\n        \n            The one-dimensional Ising model\n        \n\n        \n            An interactive exploration of the transfer matrix method. We derive the partition function and investigate magnetization and spin correlations.\n        \n\n        \n            Explore the notebook ↗"
+    "text": "Statistical mechanics\n        \n\n        \n            The one-dimensional Ising model\n        \n\n        \n            An interactive exploration of the transfer matrix method. We derive the partition function and investigate magnetization and spin correlations.\n        \n\n        \n            Explore the notebook ↗\n        \n\n    \n\n\n\n\n\n    \n        \n    \n\n    \n\n        \n            Quantum mechanics\n        \n\n        \n            Dirac delta potential\n        \n\n        \n            We solve the time-independent Schrodinger equation with the Dirac delta potential. We find the bound state and its energy. \n        \n\n        \n            Explore the notebook ↗"
   },
   {
     "objectID": "education.html#lecture-notes",
@@ -86,7 +86,7 @@
   {
     "objectID": "education/ising-model.html",
     "href": "education/ising-model.html",
-    "title": "The one-dimensional Ising model",
+    "title": "Solving the Schrödinger Equation with Dirac Delta Potential",
     "section": "",
     "text": "← Educational materials\n    \n\n    \n        Open standalone ↗"
   },
@@ -145,5 +145,12 @@
     "title": "About me",
     "section": "Hobbies",
     "text": "Hobbies\n\nBilliards\nChess\nContent creation"
+  },
+  {
+    "objectID": "education/dirac-delta-potential.html",
+    "href": "education/dirac-delta-potential.html",
+    "title": "The one-dimensional Ising model",
+    "section": "",
+    "text": "← Educational materials\n    \n\n    \n        Open standalone ↗"
   }
 ]

@@ -1,0 +1,27 @@
+
+---
+title: "The one-dimensional Ising model"
+title-block-style: none
+page-layout: full
+toc: false
+---
+
+```{=html}
+<div class="notebook-navigation">
+    <a href="../education.html">
+        ← Educational materials
+    </a>
+
+    <a href="../simulations/dirac-delta-potential.html"
+       target="_blank" rel="noopener">
+        Open standalone ↗
+    </a>
+</div>
+
+<iframe
+    class="notebook-frame"
+    src="../simulations/dirac-delta-potential.html"
+    title="Schrödinger equation with the Dirac delta potential">
+</iframe>
+```
+

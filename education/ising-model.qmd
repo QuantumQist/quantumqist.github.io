@@ -1,6 +1,6 @@
 
 ---
-title: "The one-dimensional Ising model"
+title: "Solving the Schrödinger Equation with Dirac Delta Potential"
 title-block-style: none
 page-layout: full
 toc: false
@@ -12,7 +12,7 @@ toc: false
         ← Educational materials
     </a>
 
-    <a href="../simulations/ising-model.html"
+    <a href="../simulations/dirac-delta-potential.html"
        target="_blank" rel="noopener">
         Open standalone ↗
     </a>
@@ -20,7 +20,7 @@ toc: false
 
 <iframe
     class="notebook-frame"
-    src="../simulations/ising-model.html"
-    title="The one-dimensional Ising model">
+    src="../simulations/dirac-delta-potential.html"
+    title="Solving the Schrödinger Equation with Dirac Delta Potential">
 </iframe>
 ```
