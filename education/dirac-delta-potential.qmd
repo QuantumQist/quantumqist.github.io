@@ -1,6 +1,6 @@
 
 ---
-title: "The one-dimensional Ising model"
+title: "Dirac delta potential"
 title-block-style: none
 page-layout: full
 toc: false
